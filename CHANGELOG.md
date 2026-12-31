@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.0.1 — 2027-01-01
+
+### Documentation
+
+- 添加 MIT License（`LICENSE`）。
+- 在 `README.md` 和 `NOTICE.md` 中补充许可证说明，并保留 Parsec VDD 协议参考的 BSD-2-Clause 归属。
+
 ## v1.0.0 — 2027-01-01
 
 ### Added

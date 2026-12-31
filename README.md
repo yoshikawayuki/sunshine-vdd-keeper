@@ -146,10 +146,15 @@ internal=absent
 - 仓库中的 exe 均由本仓库源码构建，可用 `build.ps1` 重建；
 - 协议参考与版权归各自项目所有，详见 [NOTICE.md](NOTICE.md)。
 
+## 许可证
+
+本项目采用 **MIT License**，详见 [LICENSE](LICENSE)。第三方依赖与协议参考的版权和许可证说明见 [NOTICE.md](NOTICE.md)。
+
 ## 文档
 
 - [架构与设计取舍](docs/ARCHITECTURE.md)
 - [操作、维护与排障](docs/OPERATIONS.md)
 - [测试记录](docs/TESTING.md)
 - [变更记录](CHANGELOG.md)
+- [许可证](LICENSE)
 - [第三方说明](NOTICE.md)
