@@ -1,0 +1,15 @@
+# Runtime state and local configuration (created on the host)
+sunshine-vdd/mode.txt
+sunshine-vdd/vdd.status
+sunshine-vdd/vdd.stop
+sunshine-vdd/*.log
+
+# Local logs and temporary files
+*.log
+*.tmp
+*.bak
+*.bak-*
+
+# User-specific editor files
+.vs/
+*.user
